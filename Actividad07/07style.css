@@ -1,0 +1,51 @@
+h1 {
+    text-align: center;
+    background-color: #0b6099;
+    color: white;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+p {
+    padding: 15px;
+    background-color: #fff200;
+    color: #4b3806;
+    border: solid 2px #d1aa02;
+    text-align: center;
+    box-shadow: 4px 4px 6px #888888;
+}
+
+.parrafo1 {
+    margin-left: 50%;
+    margin-right: 15%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 40px;
+}
+
+.parrafo2 {
+    margin-left: 15%;
+    margin-right: 50%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 40px;
+}
+
+.parrafo3 {
+    padding-left: 50%;
+    margin-left:15%;
+    margin-right: 15%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 40px;
+}
+
+.parrafo4 {
+    padding-right: 50%;
+    margin-left:15%;
+    margin-right: 15%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 40px;
+}
+

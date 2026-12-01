@@ -1,0 +1,15 @@
+ol li {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+p {
+    background-color: #f7a55b;
+    border: solid 2px #b23b1c;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 40px;
+    box-shadow: 6px 6px 8px #000000;
+    text-align: justify;
+}
+

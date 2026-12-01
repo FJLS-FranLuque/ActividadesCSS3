@@ -1,0 +1,30 @@
+h1 {
+    text-align: center;
+    border: solid 4px #2b7cb1;
+    border-radius: 40px;
+    padding: 15px;
+    margin: 20px 40px;
+    color: #ffffff;
+    text-shadow: 3px 3px 2px #000000;
+    background-color: #bee0f3;
+}
+
+p {
+    padding: 20px;
+    margin: 30px 40px;
+    border: solid 10px #184c47;
+    background-color: #83d4c3;
+    color: #8c2a38;
+    text-align: justify;
+    box-shadow: 4px 4px 6px #555555;
+}
+
+.parrafo1 {
+    /* valor1 (top-left) valor2 (top-right) valor3 (bottom-right) valor4 (bottom-left) */
+    border-radius: 50px 0px 50px 0px;
+}
+
+.parrafo2 {
+    border-radius: 50px 0px 50px 0px;
+}
+

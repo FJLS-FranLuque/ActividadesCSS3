@@ -1,0 +1,10 @@
+.caja{
+    border: 3px solid;
+    border-color:red;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding: 5px;
+    text-align:justify;
+}

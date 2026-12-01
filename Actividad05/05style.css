@@ -1,0 +1,43 @@
+h1 {
+    font-size: 3em;
+    text-align: center;
+    background-color: #8b181b;
+    color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+p {
+    padding: 20px;
+    margin-left: 30%;
+    margin-right: 30%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: solid 5px;
+    text-align: justify;
+}
+
+.parrafo1 {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
+.parrafo2 {
+    background-color: #2b7082;
+    color: white;
+    border-color: #0b4553;
+}
+
+.parrafo3 {
+    background-color: #f6921e;
+    color: white;
+    border-color: #b35602;
+}
+
+.parrafo4 {
+    background-color: black;
+    color: white;
+    border-color: #e5b922;
+}
+

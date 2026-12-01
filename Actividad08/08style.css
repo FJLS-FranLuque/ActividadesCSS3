@@ -1,0 +1,32 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    padding: 30px;
+    font-size: 3em;
+    text-align: center;
+    background-color: black;
+    background-image: url(imgs/html5.svg);
+    background-repeat: no-repeat;
+    background-size: 70px;
+    background-position: 20px 50%;
+    box-shadow: 5px 5px 5px grey;
+    margin-bottom: 50px;
+}
+
+.titulo1 {
+    color: #fc490b;
+}
+
+.titulo2 {
+    color: #52b568;
+}
+
+p {
+    margin: 25px;
+    text-align: justify;
+}
+

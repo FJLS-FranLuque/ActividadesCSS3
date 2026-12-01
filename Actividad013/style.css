@@ -1,0 +1,72 @@
+*{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding:10px;
+}
+body{
+    background-image: url(imgs/fondo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100;
+}
+.cabecera{
+    background-color: white;
+    margin-top:20px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    margin-right: 50px;
+    box-shadow: 0px 0px 8px black;
+}
+.navbar{
+    background-color: white;
+    margin-top:20px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    margin-right: 50px;
+    box-shadow: 0px 0px 8px black; 
+}
+.navbar a{
+    color:black;
+    text-decoration: none;
+    padding: 20px;
+}
+.navbar a:hover{
+    background-color: green;
+    color:white;
+}
+.cuerpo-pagina{
+    background-color: white;
+    margin-top:20px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    margin-right: 50px;
+    box-shadow: 0px 0px 8px black;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.cuerpo-pagina img{
+    width: 200px;
+    height: 300px;
+    flex-shrink: 0;
+    margin-top:20px;
+    margin-bottom: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.texto-cuerpo{
+    flex: 1;
+    min-height: 400px;
+}
+.footer{
+    background-color: white;
+    margin-top:20px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    margin-right: 50px;
+    box-shadow: 0px 0px 8px black;
+    text-align: center;
+    color: green;
+}
